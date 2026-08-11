@@ -265,7 +265,7 @@ map_server:
     use_sim_time: false
     # Overridden in launch by the "map" launch configuration or provided default value.
     # To use in yaml, remove the default "map" value in the tb3_simulation_launch.py file & provide full path to map below.
-    yaml_filename: "/home/k/2026bookbot/maps/bookbot_map_tuned.yaml"
+    yaml_filename: "maps/bookbot_map_new.yaml"
 
 map_saver:
   ros__parameters:
