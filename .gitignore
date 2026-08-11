@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.log
+*.bak*
+*.tmp
+*~
+unused_bookbot_files_*.tar.gz
+
+.ros/
+log/
+build/
+install/
